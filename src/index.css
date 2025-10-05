@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', 'Poppins', 'Montserrat', sans-serif;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .bg-earth {
+    background-image: url("https://cdn.dribbble.com/userupload/21783259/file/original-c4732902dfbf9b15ed3c5a180baebc14.gif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #000;
+  }
+
+  .outlined-text {
+    color: transparent;
+    -webkit-text-stroke: 2px white;
+    text-stroke: 2px white;
+  }
+
+  @keyframes blink {
+    0%, 49% {
+      opacity: 1;
+    }
+    50%, 100% {
+      opacity: 0;
+    }
+  }
+
+  .animate-blink {
+    animation: blink 1s infinite;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
